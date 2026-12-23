@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* Clean address: /page instead of /page.html */if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primer (for Pro Tools) manual · Stroomdoos</title>
+<!-- The manual of Primer (for Pro Tools) only. The app for Logic Pro has its own guide. noindex until the app is public. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="How to use Primer (for Pro Tools): connect, add your tracks, check the places and import.">
+<meta name="theme-color" content="#f1f0ea">
+<link rel="canonical" href="https://www.stroomdoos.com/pro-tools-manual">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/manual.css">
+</head>
+<body>
+<div class="wrap">
+<header class="bar">
+  <a class="word" href="/" aria-label="Stroomdoos home"><img src="/stroomdoos-woordmerk-kop.svg" width="2172" height="724" alt="Stroomdoos"></a>
+</header>
+<main class="doc">
+<div class="doc-head manual-head">
+<img class="app-icon" data-icon src="/primer-icon.svg" width="48" height="48" alt="Primer app icon">
+<h1>Primer <em style="white-space:nowrap">(for Pro Tools).</em></h1>
+<p class="lead">Manual. New here? <a href="/pro-tools">Download the app first</a>.</p>
+<ul class="toc">
+<li><a href="#need">What you need</a></li>
+<li><a href="#install">Install and connect</a></li>
+<li><a href="#add">Add your tracks</a></li>
+<li><a href="#session">Open a session</a></li>
+<li><a href="#places">Check where they go</a></li>
+<li><a href="#options">Options</a></li>
+<li><a href="#import">Import</a></li>
+<li><a href="#outputs">Set outputs</a></li>
+<li><a href="#undo">Undo an import</a></li>
+<li><a href="#help">Something wrong?</a></li>
+<li><a href="#updates">Updates</a></li>
+<li><a href="#remove">Remove Primer</a></li>
+<li><a href="#privacy">Privacy</a></li>
+</ul>
+</div>
+<div class="doc-body manual">
+<h2 id="need">What you need</h2>
+<p>A Mac with macOS 14 or newer, and Pro Tools 2026.4 or newer. Pro Tools can be in any language; Primer is in English. Primer reads WAV and AIFF files.</p>
+
+<h2 id="install">Install and connect</h2>
+<ol>
+<li><a href="/pro-tools">Download Primer (for Pro Tools)</a>, open the download and drag the app to Applications.</li>
+<li>Open it from Applications. The first time, your Mac asks if you want to open it. Click <strong>Open</strong>.</li>
+<li>Primer asks to connect to Pro Tools. Click <strong>Connect</strong>. Primer can now see which session is open and add tracks to it. This stays on your Mac.</li>
+</ol>
+<p>You don't have to turn anything on in System Settings.</p>
+
+<h2 id="add">Add your tracks</h2>
+<p>Drop your files or a whole folder in the window, or click <strong>Add Files…</strong> (<kbd>⌘O</kbd>). Folders inside that folder come along. Primer cleans up the names and sorts the files into groups by the words in their names. When a name says nothing, like “01”, the name of its folder counts: a file in “Vox” goes with the vocals.</p>
+<figure><img src="/manual/pro-tools/tracks.png" alt="The Primer window: KIK_in_01.wav goes on the track Kick In, OH.wav on Overheads" loading="lazy"><figcaption>Left the file, then the track it goes on, and its group on the right.</figcaption></figure>
+<ul>
+<li>Wrong group? Drag the file to another one, or click its group label.</li>
+<li>Double-click a name to change it.</li>
+<li>The arrows next to a group move the whole group up or down.</li>
+<li>Right-click a file to split a stereo file into L and R, or to take it off the list.</li>
+</ul>
+<p>Primer works with copies. Your own files don't change.</p>
+
+<h2 id="session">Open a session</h2>
+<p>Open your session or template in Pro Tools. Primer shows its name, its sample rate and what is in it.</p>
+<p>No session open yet? With your tracks in Primer, click <strong>Open…</strong>, or <strong>New Session…</strong> to make one. A new session starts empty, or as a copy of a template you choose.</p>
+<figure class="narrow"><img src="/manual/pro-tools/session.png" alt="The Pro Tools panel in Primer with the buttons New Session and Open" loading="lazy"></figure>
+
+<h2 id="places">Check where they go</h2>
+<p>Under each new name you see the place in your session.</p>
+<dl>
+<div><dt>On your track</dt><dd>The empty track in your session for this sound. <em>KIK_in_01.wav</em> goes on your track Kick In, <em>SNR btm.wav</em> on Snare Bottom. The track keeps its own name, plug-ins and output.</dd></div>
+<div><dt>New track above, in or below …</dt><dd>A new track, next to the aux, folder or track it belongs with.</dd></div>
+<div><dt>New track at the end</dt><dd>Nothing in the session matches this group.</dd></div>
+</dl>
+<p>Click the place to pick another empty track, or a new one. A file never goes on a track that already has audio.</p>
+<p>The names don't have to match letter for letter. Primer knows the usual abbreviations, spellings and numbers, also with the name of a microphone or a program added. When more than one place could be right, it asks. Answer the questions at the top of the list and the import button turns on.</p>
+<figure><img src="/manual/pro-tools/questions.png" alt="Two files at the top of the list with the question: Where do you want these?" loading="lazy"></figure>
+<p>The menu next to a group name picks the aux for its new tracks. Primer remembers your choice.</p>
+
+<h2 id="options">Options</h2>
+<dl>
+<div><dt>Strip silence</dt><dd>Only the parts with sound go on the track. The sliders set the threshold and how much stays before and after. <strong>Set threshold per file</strong> follows the level of each file.</dd></div>
+<div><dt>Add markers</dt><dd>Shows up when your files have markers in them.</dd></div>
+<div><dt>Fake stereo to mono</dt><dd>Shows up when a stereo file has exactly the same sound left and right.</dd></div>
+<div><dt>Folder per group</dt><dd>Puts the new tracks of a group in their own folder, when the session has no aux for that group.</dd></div>
+<div><dt>Your own words</dt><dd>Tell Primer which words belong to which group, for the names you use yourself.</dd></div>
+<div><dt>Learned names</dt><dd>Moved a file to another group before an import? Primer puts that name there by itself the next time. <strong>Forget</strong> clears what it learned.</dd></div>
+</dl>
+<figure class="narrow"><img src="/manual/pro-tools/words.png" alt="The window Your Own Words with a field for each group" loading="lazy"></figure>
+
+<h2 id="import">Import</h2>
+<p>Click <strong>Import to Pro Tools</strong> (<kbd>⌘↩</kbd>). Wait until Primer says it is finished before you change things in the session.</p>
+<ul>
+<li>Pro Tools converts files with another sample rate to the rate of the session.</li>
+<li>A rough mix comes in muted, and Primer never cuts it.</li>
+<li>Primer doesn't change the tempo. It tells you when your files have another tempo than the session.</li>
+</ul>
+<p>Save the session in Pro Tools afterwards. This is a beta, so keep a copy of important sessions.</p>
+
+<h2 id="outputs">Set outputs</h2>
+<p>Sometimes only Pro Tools can set an output. Primer then shows one track for each aux.</p>
+<ol>
+<li>Set the output of those tracks in Pro Tools.</li>
+<li>Click <strong>Copy to the Other …</strong> in Primer. The other tracks of each group get the same output.</li>
+</ol>
+<figure class="narrow"><img src="/manual/pro-tools/outputs.png" alt="The card in Primer that shows which outputs to set in Pro Tools" loading="lazy"></figure>
+<p>Want to do them all yourself? Click <strong>Skip</strong>. The list keeps showing which output each track needs.</p>
+
+<h2 id="undo">Undo an import</h2>
+<p>Click <strong>Undo Import…</strong> right after the import. Primer removes the new tracks, with everything you did on them, and empties the tracks of your own that it filled. A track where you changed the audio stays. The audio files and markers stay in the session.</p>
+<p>In a 32-bit float session there is no Undo Import. Primer tells you so after the import.</p>
+
+<h2 id="help">Something wrong?</h2>
+<dl>
+<div><dt>Primer says Pro Tools is not connected</dt><dd>Add your tracks, then click <strong>Connect</strong> in Primer.</dd></div>
+<div><dt>The import seems to wait</dt><dd>Look in Pro Tools. A window there may be waiting for you.</dd></div>
+<div><dt>The import stopped halfway</dt><dd>Open the same session in Pro Tools and click <strong>Check Again</strong> in Primer. It looks at what came in and finishes the rest.</dd></div>
+<div><dt>Primer can’t tell if a track is right</dt><dd>Look at that track in Pro Tools. To do it again, right-click the file in Primer and choose <strong>Import Again</strong>.</dd></div>
+<div><dt>A file is still in iCloud</dt><dd>Download it in Finder, then add it again.</dd></div>
+<div><dt>The update does not install</dt><dd>Move Primer to Applications and open it from there.</dd></div>
+<div><dt>Something else</dt><dd>Choose <strong>Help &gt; Report a Problem…</strong> in the app. You see the report before you send it, and <strong>Hide names</strong> turns your file and track names into numbers. Or mail <a href="mailto:support@stroomdoos.com">support@stroomdoos.com</a>.</dd></div>
+</dl>
+
+<h2 id="updates">Updates</h2>
+<p>Choose <strong>Primer (for Pro Tools) &gt; Check for Updates…</strong>. With <strong>Check for Updates Automatically</strong> in the same menu, Primer looks once a day. You choose when to install.</p>
+
+<h2 id="remove">Remove Primer</h2>
+<p>Drag Primer (for Pro Tools) from Applications to the Trash. To remove its list of past imports too, choose <strong>Go &gt; Go to Folder…</strong> in Finder, go to <kbd>~/Library/Application Support</kbd> and drag the folder “Primer for Pro Tools” to the Trash. Your sessions stay as they are.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>Your audio stays on your Mac. Primer goes online to look for updates, and to send a report when you click Send Report. A report has no audio in it. More on the <a href="/privacy">privacy page</a>.</p>
+<p class="note">Not affiliated with Avid. Pro Tools is a trademark or registered trademark of Avid Technology, Inc. or its subsidiaries in the United States and/or other countries.</p>
+</div>
+</main>
+</div>
+<footer class="foot foot-dark">
+  <div class="wrap">
+    <img class="foot-word" src="/stroomdoos-woordmerk-licht.svg" width="1916" height="466" alt="Stroomdoos">
+    <div class="foot-meta"><span>© 2026 Stroomdoos · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span></div>
+  </div>
+</footer>
+</body>
+</html>

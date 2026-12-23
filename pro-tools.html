@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* Clean address: /page instead of /page.html */if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Primer (for Pro Tools) beta · Stroomdoos</title>
+<!-- The download of Primer (for Pro Tools) only. Its link and file line are filled in by scripts/publish-pro-tools.sh in the app repo.
+     Primer (for Logic Pro) has its own page (download.html) and its own scripts: nothing here may point to its files.
+     noindex and not in the sitemap: testers get the link. /pro-tools?start starts the download by itself. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Download the Primer beta for Pro Tools.">
+<meta name="theme-color" content="#f1f0ea">
+<link rel="canonical" href="https://www.stroomdoos.com/pro-tools">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap">
+<link rel="stylesheet" href="/site.css">
+<style>
+.dl{background:var(--motif);color:var(--ink);padding:clamp(24px,4vw,44px);border-radius:var(--radius);display:grid;gap:18px;justify-items:start}
+.doc-body .dl .btn{margin:0;gap:12px;font-size:19px;padding:17px 30px 17px 26px;white-space:nowrap}
+.dl .btn svg{width:20px;height:20px;flex:none;transition:transform .25s var(--ease)}
+.dl .btn:hover svg{transform:translateY(2px)}
+.dl .file{font-size:var(--t-small);font-variant-numeric:tabular-nums}
+.doc-body .dl .note{margin:0;font-size:var(--t-small);font-weight:600;color:var(--ink)}
+.dl .note[hidden]{display:none}
+.doc-body .needs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.doc-body .needs li{margin:0;padding:6px 12px;border:1px solid rgba(23,25,28,.16);border-radius:999px;font-size:var(--t-small);color:var(--soft)}
+.doc-body .steps{list-style:none;margin:56px 0 0;padding:0;counter-reset:step;border-top:1px solid rgba(23,25,28,.14)}
+.doc-body .steps li{counter-increment:step;display:grid;grid-template-columns:56px 1fr;gap:6px 18px;margin:0;padding:24px 0;border-bottom:1px solid rgba(23,25,28,.14)}
+.steps li::before{content:counter(step);grid-row:span 2;font-weight:800;font-stretch:75%;font-size:56px;line-height:.8;color:var(--motif)}
+.steps b{font-size:var(--t-head);font-weight:800;font-stretch:75%;letter-spacing:-.02em;line-height:1}
+.steps span{color:var(--soft)}
+.help{margin-top:40px;display:grid;gap:6px;font-size:var(--t-small);color:var(--soft)}
+.doc-body .help p{margin:0}
+@media (max-width:900px){
+  .doc{padding-top:clamp(24px,5vh,48px)}
+  .doc-body .dl .btn{width:100%;font-size:18px;padding:16px 20px}
+  .doc-body .steps li{grid-template-columns:44px 1fr;padding:20px 0}
+  .steps li::before{font-size:46px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="bar">
+  <a class="word" href="/" aria-label="Stroomdoos home"><img src="/stroomdoos-woordmerk-kop.svg" width="2172" height="724" alt="Stroomdoos"></a>
+</header>
+<main class="doc">
+<div class="doc-head">
+<img class="app-icon" data-icon src="/primer-icon.svg" width="48" height="48" alt="Primer app icon">
+<h1>Primer <em style="white-space:nowrap">(for Pro Tools).</em></h1>
+<p class="lead">Three steps and you're ready.</p>
+</div>
+<div class="doc-body">
+
+<div class="dl">
+  <p class="note" id="dl-phone" hidden>Primer runs on a Mac. Open this page on your Mac to download it.</p>
+  <a class="btn" id="dl" href="https://github.com/iucsola/stroomdoos/releases/download/primer-pro-tools-0.2.0/Primer-for-Pro-Tools-0.2.0.dmg">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m-4.5-4.5L10 13l4.5-4.5M4 17h12"/></svg>
+    Download for Mac
+  </a>
+  <span class="file">Beta · version 0.2.0 · 7.0 MB (.dmg)</span>
+  <p class="note" id="dl-started" role="status" hidden>Your download has started. Nothing happening? Click the button.</p>
+</div>
+<ul class="needs" aria-label="Requirements">
+  <li>macOS 14 or newer</li>
+  <li>Pro Tools 2026.4 or newer</li>
+</ul>
+
+<ol class="steps">
+<li><b>Drag it to Applications.</b><span>Open the download and drag Primer to the Applications folder next to it.</span></li>
+<li><b>Open Primer.</b><span>The first time, your Mac asks if you want to open it. Click Open.</span></li>
+<li><b>Connect to Pro Tools.</b><span>Click Connect and drop your tracks in Primer. Then open your session, or make a new one. Each file goes on the empty track for it in your template, or on a new one.</span></li>
+</ol>
+
+<div class="help">
+<p>This is a beta. Keep a copy of important sessions.</p>
+<p>Already have it? Choose Primer (for Pro Tools) &gt; Check for Updates.</p>
+<p>Something wrong? Choose Help &gt; Report a Problem in the app, or mail <a href="mailto:support@stroomdoos.com">support@stroomdoos.com</a>.</p>
+<p>How everything works: <a href="/pro-tools-manual">read the manual</a>.</p>
+<p>Working in Logic Pro? That is a separate app: <a href="/download">Primer for Logic Pro</a>.</p>
+<p>Not affiliated with Avid. Pro Tools is a trademark or registered trademark of Avid Technology, Inc. or its subsidiaries in the United States and/or other countries.</p>
+</div>
+</div>
+</main>
+</div>
+<footer class="foot foot-dark">
+  <div class="wrap">
+    <img class="foot-word" src="/stroomdoos-woordmerk-licht.svg" width="1916" height="466" alt="Stroomdoos">
+    <div class="foot-meta"><span>© 2026 Stroomdoos · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span></div>
+  </div>
+</footer>
+<script>
+(function () {
+  var a = document.getElementById('dl');
+  if (!a) return;
+  var ua = navigator.userAgent;
+  // Phone or tablet: say that Primer is for the Mac. The button stays.
+  var mobile = /iPhone|iPod|iPad|Android/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (mobile) document.getElementById('dl-phone').hidden = false;
+  // Opened from the beta email (/download?start): start the download by itself, once
+  // (the address loses ?start, so a reload does not download again).
+  if (!mobile && /[?&]start\b/.test(location.search)) {
+    document.getElementById('dl-started').hidden = false;
+    history.replaceState(null, '', location.pathname + location.hash);
+    setTimeout(function () { location.href = a.href; }, 500);
+  }
+})();
+</script>
+</body>
+</html>

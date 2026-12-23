@@ -1,0 +1,19 @@
+/* The manuals: one page per app (logic-manual.html, pro-tools-manual.html), the same look. */
+.doc .toc{margin-top:36px;padding:0;list-style:none;font-size:var(--t-small)}
+.toc li{margin-top:2px}
+.toc a{display:inline-block;padding:5px 0;text-decoration:none;color:var(--soft)}
+.toc a:hover{text-decoration:underline;color:var(--ink)}
+.doc-body.manual{max-width:none}
+.manual>p,.manual>ul,.manual>ol,.manual dl{max-width:64ch}
+.manual h2{margin-top:clamp(64px,9vh,104px);scroll-margin-top:24px}
+.manual figure{margin-top:28px}
+.manual figure img{width:100%;height:auto;border-radius:var(--radius);border:1px solid rgba(23,25,28,.14)}
+.manual figure.narrow img{max-width:380px}
+.manual figcaption{margin-top:10px;font-size:var(--t-small);color:var(--soft);max-width:64ch}
+.manual dl{margin-top:20px;border-top:1px solid rgba(23,25,28,.14)}
+.manual dl>div{padding:16px 0;border-bottom:1px solid rgba(23,25,28,.14)}
+.manual dt{font-weight:700}
+.manual dd{margin-top:4px;color:var(--soft)}
+.manual kbd{font:inherit;font-weight:700;white-space:nowrap}
+@media (min-width:901px){.manual-head{position:sticky;top:32px}}
+@media (max-width:900px){.toc a{padding:12px 0}.toc li{margin:0}}
