@@ -3,15 +3,15 @@
     <channel>
         <title>Primer</title>
         <item>
-            <title>0.94.0</title>
-            <pubDate>Wed, 16 Dec 2026 10:27:48 +0100</pubDate>
+            <title>0.95.0</title>
+            <pubDate>Wed, 23 Dec 2026 10:03:47 +0100</pubDate>
             <link>https://www.stroomdoos.com/beta.html</link>
-            <sparkle:version>502767</sparkle:version>
-            <sparkle:shortVersionString>0.94.0</sparkle:shortVersionString>
+            <sparkle:version>512983</sparkle:version>
+            <sparkle:shortVersionString>0.95.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul><li>Many small fixes and improvements.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/iucsola/stroomdoos/releases/download/primer-0.94.0/Primer-0.94.0.zip" length="8077581" type="application/octet-stream" sparkle:edSignature="1hMwnqjoAt1PhshzJEf3R0tfCzkQ8k7wG0SEptyJyRITXZ6uVRCmdRAnCgnCVtO+mHghyfv7ztnHhC6sFJ+eAg=="/>
+            <enclosure url="https://github.com/iucsola/stroomdoos/releases/download/primer-0.95.0/Primer-0.95.0.zip" length="8267712" type="application/octet-stream" sparkle:edSignature="4+jSVO0cOceHWf5tWItkLEjp7QzWYgOAzT0ngtfrghcQkqvr7Ak2+cLQepXeeZjsO0NBpMl9+IRNSsXP4EvbCA=="/>
         </item>
     </channel>
 </rss>
